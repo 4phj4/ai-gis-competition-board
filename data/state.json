@@ -67,7 +67,7 @@
       "published_at": null,
       "content_hash": "cc89d7e36ad506e5461b3569850cd846e93cae0dd8f109d5e7384260021ea888",
       "first_seen_at": "2026-10-11T18:40:27+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "baseline",
       "changed_at": null,
       "change_details": []
@@ -92,7 +92,7 @@
       "published_at": null,
       "content_hash": "cd36b44272be20c8e3c085bba8305f8dc833c21682272d75a600488984245ba2",
       "first_seen_at": "2026-10-11T18:40:27+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "baseline",
       "changed_at": null,
       "change_details": []
@@ -117,7 +117,7 @@
       "published_at": null,
       "content_hash": "966272d58aa25e1196956f40ba1d58adc50dadf85fe19dc5fcc14c7a9990e30e",
       "first_seen_at": "2026-10-11T18:40:27+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "baseline",
       "changed_at": null,
       "change_details": []
@@ -169,7 +169,7 @@
       "published_at": null,
       "content_hash": "7c5553c05a0475aa1edf1a341d289cccc63143a2a3afb585b42e140f3be70c62",
       "first_seen_at": "2026-10-11T18:40:27+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "baseline",
       "changed_at": null,
       "change_details": []
@@ -471,9 +471,9 @@
       "published_at": null,
       "content_hash": "5cac8c90ea84c09c11b0e8de8945d01be9142ecd3c259309a82a9a654556086c",
       "first_seen_at": "2026-11-08T13:32:09+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "changed",
-      "changed_at": "2026-12-18T12:03:13+08:00",
+      "changed_at": "2026-12-19T11:58:44+08:00",
       "change_details": [
         "官方页面正文有变化，提取字段未变化；请核对原文"
       ]
@@ -498,9 +498,9 @@
       "published_at": null,
       "content_hash": "bfc75e843cf66b8f948a5c94e152a19d5e7da5706933b847688fc763ecd1eee9",
       "first_seen_at": "2026-11-08T13:32:09+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "changed",
-      "changed_at": "2026-12-18T12:03:13+08:00",
+      "changed_at": "2026-12-19T11:58:44+08:00",
       "change_details": [
         "官方页面正文有变化，提取字段未变化；请核对原文"
       ]
@@ -525,9 +525,9 @@
       "published_at": null,
       "content_hash": "df0653490f401fe4bb821d1ed81bbb52d20c026b3831718aee8fbf4288e1c8b6",
       "first_seen_at": "2026-11-09T12:49:13+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "new",
-      "changed_at": "2026-12-18T12:03:13+08:00",
+      "changed_at": "2026-12-19T11:58:44+08:00",
       "change_details": []
     },
     "fa4bc0685d0f9b19": {
@@ -700,9 +700,9 @@
       "published_at": null,
       "content_hash": "b3299f48c5d276b51e757c9aeea004ca8d3bf401b6c84fc43dc339ecb88172de",
       "first_seen_at": "2026-11-26T14:59:00+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "new",
-      "changed_at": "2026-12-18T12:03:13+08:00",
+      "changed_at": "2026-12-19T11:58:44+08:00",
       "change_details": []
     },
     "749f9ccdad0c0ee4": {
@@ -777,9 +777,9 @@
       "published_at": null,
       "content_hash": "66643a2723b1b593a12caca5a3769a3e9eccb7265614d30ed586bb3cb02e516e",
       "first_seen_at": "2026-12-04T07:54:50+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "new",
-      "changed_at": "2026-12-18T12:03:13+08:00",
+      "changed_at": "2026-12-19T11:58:44+08:00",
       "change_details": []
     },
     "e43c91f210a76cbc": {
@@ -802,9 +802,9 @@
       "published_at": null,
       "content_hash": "91efca660613e1888926c04a6750fd3b265f7afc9c2a9767c653c20ac011b1a7",
       "first_seen_at": "2026-12-14T20:37:39+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "new",
-      "changed_at": "2026-12-18T12:03:13+08:00",
+      "changed_at": "2026-12-19T11:58:44+08:00",
       "change_details": []
     },
     "502164ff648093ad": {
@@ -852,21 +852,46 @@
       "published_at": null,
       "content_hash": "497a210d2dc96fde691c0cc5cc833f9bf576657f724194c9dd101957bbc23213",
       "first_seen_at": "2026-12-16T19:06:13+08:00",
-      "last_checked_at": "2026-12-18T12:03:13+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
       "change_type": "new",
-      "changed_at": "2026-12-18T12:03:13+08:00",
+      "changed_at": "2026-12-19T11:58:44+08:00",
+      "change_details": []
+    },
+    "0d8bfdf72b1be3b4": {
+      "id": "0d8bfdf72b1be3b4",
+      "title": "QwenPaw 开发大赛｜快速报名不组队，一人最多投 6 件",
+      "category": "AI",
+      "opportunity_type": "竞赛",
+      "campus_source": false,
+      "source_id": "modelscope",
+      "source_name": "魔搭社区",
+      "official_url": "https://modelscope.cn/events/463/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D",
+      "registration_method": "赛事页提供报名入口",
+      "registration_url": "https://modelscope.cn/events/463/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D",
+      "registration_deadline": "2027-01-12",
+      "submission_deadline": null,
+      "campus_deadline": null,
+      "major_official": null,
+      "major_suggestion": "AI 应用开发相关方向",
+      "notes": "请核对公告原文中的组队、资格与费用要求。",
+      "published_at": null,
+      "content_hash": "091f8454e0354e21a5e6102f0e1d98d8435bf1692cce769ab99b0003a1770b2b",
+      "first_seen_at": "2026-12-19T11:58:44+08:00",
+      "last_checked_at": "2026-12-19T11:58:44+08:00",
+      "change_type": "new",
+      "changed_at": "2026-12-19T11:58:44+08:00",
       "change_details": []
     }
   },
-  "last_success_at": "2026-12-18T12:03:13+08:00",
+  "last_success_at": "2026-12-19T11:58:44+08:00",
   "sources": [
     {
       "id": "modelscope",
       "name": "魔搭社区",
       "url": "https://modelscope.cn/events",
       "status": "ok",
-      "reason": "读取 1 条",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "reason": "读取 2 条",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "列表采集"
     },
     {
@@ -915,7 +940,7 @@
       "url": "https://www.datafountain.cn/competitions",
       "status": "ok",
       "reason": "已读取公开列表；当前无符合筛选条件的公告",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "列表采集"
     },
     {
@@ -940,7 +965,7 @@
       "url": "https://contest.geoscene.cn/overview",
       "status": "ok",
       "reason": "读取 1 条",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "单页监测"
     },
     {
@@ -949,7 +974,7 @@
       "url": "https://www.csgpc.org/detail/27080.html",
       "status": "ok",
       "reason": "读取 1 条",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "单页监测"
     },
     {
@@ -958,7 +983,7 @@
       "url": "https://contest.gisera.com/view_197.html",
       "status": "ok",
       "reason": "读取 1 条",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "单页监测"
     },
     {
@@ -975,7 +1000,7 @@
       "url": "https://lablab.ai/ai-hackathons/amd-developer-hackathon-act-iii",
       "status": "error",
       "reason": "410 Client Error: Gone for url: https://lablab.ai/ai-hackathons/amd-developer-hackathon-act-iii",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "单页监测"
     },
     {
@@ -1000,7 +1025,7 @@
       "url": "https://www.grss-ieee.org/community/technical-committees/2026-ieee-grss-data-fusion-contest/",
       "status": "ok",
       "reason": "读取 1 条",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "单页监测"
     },
     {
@@ -1015,9 +1040,9 @@
       "id": "nuist_bulletin",
       "name": "南信大创新创业公告",
       "url": "https://bulletin.nuist.edu.cn/cxcy.htm",
-      "status": "ok",
-      "reason": "读取 10 条",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "status": "partial",
+      "reason": "读取 2 条；8 条详情失败",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "列表采集"
     },
     {
@@ -1026,7 +1051,7 @@
       "url": "https://ycxy.nuist.edu.cn/65/list.htm",
       "status": "ok",
       "reason": "已读取公开列表；当前无符合筛选条件的公告",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "列表采集"
     },
     {
@@ -1059,7 +1084,7 @@
       "url": "https://cy.ncss.cn/en/notifications/list",
       "status": "ok",
       "reason": "已读取公开列表；当前无符合筛选条件的公告",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "列表采集"
     },
     {
@@ -1068,7 +1093,7 @@
       "url": "https://www.tiaozhanbei.net/",
       "status": "ok",
       "reason": "已读取公开列表；当前无符合筛选条件的公告",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "列表采集"
     },
     {
@@ -1077,7 +1102,7 @@
       "url": "https://www.mcm.edu.cn/",
       "status": "ok",
       "reason": "读取 2 条",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "列表采集"
     },
     {
@@ -1102,7 +1127,7 @@
       "url": "https://www.nuedc-training.com.cn/",
       "status": "ok",
       "reason": "读取 2 条",
-      "checked_at": "2026-12-18T12:03:13+08:00",
+      "checked_at": "2026-12-19T11:58:44+08:00",
       "coverage": "列表采集"
     },
     {
@@ -1114,7 +1139,7 @@
       "checked_at": null
     }
   ],
-  "last_run_at": "2026-12-18T12:03:13+08:00",
+  "last_run_at": "2026-12-19T11:58:44+08:00",
   "baseline_at": "2026-10-11T18:40:27+08:00",
   "initialized_sources": [
     "csgpc",
